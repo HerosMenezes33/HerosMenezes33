@@ -11,14 +11,16 @@
   <a href="https://github.com/HerosMenezes33/Kaos-Wiki-C6">
     <img src="https://img.shields.io/badge/KAOS_ATLAS-Interlude_C6-38BDF8?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=070B12" alt="KAOS Atlas Wiki C6" />
   </a>
-  <img src="https://img.shields.io/badge/AI_ENGINEERING-Multi--Agent_ORC-10B981?style=for-the-badge&logo=openai&logoColor=F8FAFC&labelColor=070B12" alt="AI Engineering" />
+  <a href="https://github.com/HerosMenezes33/KAOS-ORC">
+    <img src="https://img.shields.io/badge/KAOS_ORC-Multi--Agent_App-10B981?style=for-the-badge&logo=openai&logoColor=F8FAFC&labelColor=070B12" alt="KAOS ORC" />
+  </a>
 </p>
 
 <br />
 
 ### Sobre
 
-Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**: um ecossistema integrado de **orquestração multi-agente por IA**, **engenharia de dados**, **engines visuais/audiovisuais em GPU (RTX)** e **plataformas web full-stack** voltadas a comunidades de jogos e automação técnica.
+Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**: ecossistema modular composto por um **aplicativo de orquestração multi-agente (KAOS ORC)**, **engines independentes de skills** (Visual, Vídeo, Pesquisa e Marca), **plataformas web full-stack** e uma **base de conhecimento viva (Obsidian KAOS)**.
 
 <p align="center">
   <img src="./assets/readme/kaos-divider.svg" alt="KAOS Divider" width="100%" />
@@ -34,32 +36,39 @@ Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**:
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="#arquitetura-do-ecossistema">
+      <a href="https://github.com/HerosMenezes33/KAOS-ORC" target="_blank" rel="noopener noreferrer">
         <img src="./assets/cards/card-kaos-orc-official.jpg" alt="KAOS ORC — AI Agent Orchestration" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-kaos-video-engine-official.jpg" alt="KAOS VIDEO ENGINE — Visual Production & Automation" width="100%" />
+      <a href="https://github.com/HerosMenezes33/KAOS-Visual-Engine" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/cards/card-kaos-visual-engine-official.jpg" alt="KAOS VISUAL ENGINE — AI Restoration & 4K Render" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-kaos-visual-engine-official.jpg" alt="KAOS VISUAL ENGINE — AI Restoration & 4K Render" width="100%" />
+      <a href="https://github.com/HerosMenezes33/KAOS-Video-Engine" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/cards/card-kaos-video-engine-official.jpg" alt="KAOS VIDEO ENGINE — Visual Production & Automation" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="#arquitetura-do-ecossistema">
+      <a href="https://github.com/HerosMenezes33/KAOS-Research-Engine" target="_blank" rel="noopener noreferrer">
         <img src="./assets/cards/card-kaos-research-engine-official.jpg" alt="KAOS RESEARCH ENGINE — Data Curation & Intelligence" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
+      <a href="https://github.com/HerosMenezes33/KAOS-Brand-Engine" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/cards/card-kaos-brand-engine-official.jpg" alt="KAOS BRAND ENGINE — Identity, Vector & Design System" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-dota-society-official.jpg" alt="DOTA SOCIETY — Competitive Gaming & Analytics" width="100%" />
+        <img src="./assets/cards/card-dota-society-official.jpg" alt="DOTA SOCIETY — Competitive Gaming & Analytics" width="50%" />
       </a>
     </td>
   </tr>
@@ -71,14 +80,16 @@ Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**:
 
 ### Arquitetura do Ecossistema
 
-| Camada | Engine / Produto | Responsabilidade |
-|---|---|---|
-| **Produto Público** | [**KAOS Atlas · Wiki C6**](https://www.kaoshub.com.br) | Enciclopédia interativa Lineage II Interlude C6 com +15.041 registros, 341 quests, GPS de rotas, visualizador 3D e 4 idiomas |
-| **Orquestração IA** | **KAOS ORC** | Coordenação multi-agente (Codex, Gemini, OpenCode, NVIDIA NIM), roteamento por capacidade, filas e recuperação automática |
-| **Produção Audiovisual** | **KAOS Video Engine** | Pipeline automatizado com ComfyUI (LTX-Video), Blender, Remotion, Playwright e FFmpeg |
-| **Visual & Marca** | **KAOS Visual & Brand Engine** | Super-resolução neural 4x (Real-ESRGAN / CUDA), restauração não destrutiva, design tokens e identidade unificada |
-| **Inteligência de Dados** | **KAOS Research Engine** | Curadoria, reconciliação e auditoria de grandes bases SQLite com proveniência verificada |
-| **Comunidade** | **Dota Society** | Ferramentas competitivas, analytics e automação comunitária sob o guarda-chuva KAOS HUB |
+| Componente | Classificação | Repositório | Responsabilidade |
+|---|---|---|---|
+| **KAOS ORC** | **Aplicativo** | [`KAOS-ORC`](https://github.com/HerosMenezes33/KAOS-ORC) *(privado)* | Gerenciamento e orquestração multi-agente (Codex, Gemini, OpenCode, NVIDIA NIM) e carregamento seletivo de engines |
+| **KAOS Visual Engine** | **Engine de skills** | [`KAOS-Visual-Engine`](https://github.com/HerosMenezes33/KAOS-Visual-Engine) *(privado)* | Tratamento, restauração e super-resolução neural 4x (Real-ESRGAN / CUDA) de imagens |
+| **KAOS Video Engine** | **Engine de skills** | [`KAOS-Video-Engine`](https://github.com/HerosMenezes33/KAOS-Video-Engine) *(privado)* | Produção e automação audiovisual (ComfyUI, Blender, Remotion, Playwright, FFmpeg) |
+| **KAOS Research Engine** | **Engine de skills** | [`KAOS-Research-Engine`](https://github.com/HerosMenezes33/KAOS-Research-Engine) *(privado)* | Pesquisa, extração, reconciliação e validação de dados com proveniência verificada |
+| **KAOS Brand Engine** | **Engine de skills** | [`KAOS-Brand-Engine`](https://github.com/HerosMenezes33/KAOS-Brand-Engine) *(privado)* | Identidade visual, design tokens, templates e materiais gráficos padronizados |
+| **KAOS Atlas** | **Projeto** | [`Kaos-Wiki-C6`](https://github.com/HerosMenezes33/Kaos-Wiki-C6) *(público)* | Wiki e ferramentas de Lineage II Interlude C6 publicada em [www.kaoshub.com.br](https://www.kaoshub.com.br) |
+| **Dota Society** | **Projeto** | *Em planejamento* | Comunidade e análise competitiva de partidas de Dota 2 |
+| **Obsidian KAOS** | **Base de conhecimento** | *Cofre local* | Memória institucional, arquitetura, backups verificados e continuidade operacional |
 
 <p align="center">
   <img src="./assets/readme/kaos-divider.svg" alt="KAOS Divider" width="100%" />
