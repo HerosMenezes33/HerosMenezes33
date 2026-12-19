@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://www.kaoshub.com.br" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/github-profile-banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banners/github-profile-banner-light.png" />
-      <img alt="KAOS Ecosystem — Heros Menezes" src="./assets/banners/github-profile-banner-dark.png" width="100%" />
-    </picture>
+    <img alt="KAOS HUB — Independent Technology Lab" src="./assets/banners/banner-kaos-hub-official.jpg" width="100%" />
   </a>
 </p>
 
@@ -22,9 +18,7 @@
 
 ### Sobre
 
-Arquiteto de sistemas e construtor do **Ecossistema KAOS** — uma plataforma integrada de **orquestração multi-agente por IA**, **engenharia de dados**, **engines visuais/audiovisuais em GPU** e **produtos web full-stack** voltados a comunidades de jogos e automação técnica.
-
-Foco em **confiabilidade verificável**, **identidade visual consistente**, **pipelines locais com GPU (RTX)** e **entrega contínua orientada a dados reais**.
+Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**: um ecossistema integrado de **orquestração multi-agente por IA**, **engenharia de dados**, **engines visuais/audiovisuais em GPU (RTX)** e **plataformas web full-stack** voltadas a comunidades de jogos e automação técnica.
 
 <p align="center">
   <img src="./assets/readme/kaos-divider.svg" alt="KAOS Divider" width="100%" />
@@ -35,37 +29,37 @@ Foco em **confiabilidade verificável**, **identidade visual consistente**, **pi
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://www.kaoshub.com.br" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/cards/card-kaos-hub.png" alt="KAOS HUB — Portal Central" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
       <a href="https://github.com/HerosMenezes33/Kaos-Wiki-C6" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/cards/card-kaos-atlas.png" alt="KAOS Atlas — Wiki Lineage II Interlude C6" width="100%" />
+        <img src="./assets/cards/card-kaos-atlas-official.jpg" alt="KAOS ATLAS — Game Knowledge & Tools" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="#arquitetura-do-ecossistema">
+        <img src="./assets/cards/card-kaos-orc-official.jpg" alt="KAOS ORC — AI Agent Orchestration" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-kaos-orc.png" alt="KAOS ORC — Multi-Agent Orchestration Engine" width="100%" />
+        <img src="./assets/cards/card-kaos-video-engine-official.jpg" alt="KAOS VIDEO ENGINE — Visual Production & Automation" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-kaos-visual-brand.png" alt="KAOS Visual & Brand Engine" width="100%" />
+        <img src="./assets/cards/card-kaos-visual-engine-official.jpg" alt="KAOS VISUAL ENGINE — AI Restoration & 4K Render" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-kaos-research-video.png" alt="KAOS Research & Video Engine" width="100%" />
+        <img src="./assets/cards/card-kaos-research-engine-official.jpg" alt="KAOS RESEARCH ENGINE — Data Curation & Intelligence" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="#arquitetura-do-ecossistema">
-        <img src="./assets/cards/card-dota-society.png" alt="Dota Society — Comunidade & Ferramentas" width="100%" />
+        <img src="./assets/cards/card-dota-society-official.jpg" alt="DOTA SOCIETY — Competitive Gaming & Analytics" width="100%" />
       </a>
     </td>
   </tr>
@@ -79,11 +73,12 @@ Foco em **confiabilidade verificável**, **identidade visual consistente**, **pi
 
 | Camada | Engine / Produto | Responsabilidade |
 |---|---|---|
-| **Produto Público** | [**KAOS HUB / Atlas C6**](https://www.kaoshub.com.br) | Enciclopédia interativa Lineage II Interlude C6 com +15.041 registros, 341 quests, GPS de rotas, visualizador 3D e 4 idiomas |
+| **Produto Público** | [**KAOS Atlas · Wiki C6**](https://www.kaoshub.com.br) | Enciclopédia interativa Lineage II Interlude C6 com +15.041 registros, 341 quests, GPS de rotas, visualizador 3D e 4 idiomas |
 | **Orquestração IA** | **KAOS ORC** | Coordenação multi-agente (Codex, Gemini, OpenCode, NVIDIA NIM), roteamento por capacidade, filas e recuperação automática |
-| **Visual & Marca** | **KAOS Visual & Brand Engine** | Super-resolução neural 4x (Real-ESRGAN / CUDA), restauração não destrutiva, design tokens e identidade vetorial unificada |
-| **Pesquisa & Mídia** | **KAOS Research & Video Engine** | Curadoria e validação de dados (SQLite), automação Playwright, ComfyUI (LTX-Video), Blender e Remotion |
-| **Comunidade** | **Dota Society** | Ferramentas competitivas, analytics e automação comunitária sob o guarda-chuva KAOS |
+| **Produção Audiovisual** | **KAOS Video Engine** | Pipeline automatizado com ComfyUI (LTX-Video), Blender, Remotion, Playwright e FFmpeg |
+| **Visual & Marca** | **KAOS Visual & Brand Engine** | Super-resolução neural 4x (Real-ESRGAN / CUDA), restauração não destrutiva, design tokens e identidade unificada |
+| **Inteligência de Dados** | **KAOS Research Engine** | Curadoria, reconciliação e auditoria de grandes bases SQLite com proveniência verificada |
+| **Comunidade** | **Dota Society** | Ferramentas competitivas, analytics e automação comunitária sob o guarda-chuva KAOS HUB |
 
 <p align="center">
   <img src="./assets/readme/kaos-divider.svg" alt="KAOS Divider" width="100%" />
@@ -107,5 +102,5 @@ Foco em **confiabilidade verificável**, **identidade visual consistente**, **pi
 </p>
 
 <p align="center">
-  <sub><strong>KAOS Ecosystem</strong> · Knowledge. Strategy. Technology. · <a href="https://www.kaoshub.com.br">www.kaoshub.com.br</a></sub>
+  <sub><strong>KAOS HUB — Independent Technology Lab</strong> · <a href="https://www.kaoshub.com.br">www.kaoshub.com.br</a></sub>
 </p>
