@@ -87,7 +87,7 @@ Arquiteto de sistemas e fundador do **KAOS HUB — Independent Technology Lab**:
 | **KAOS Video Engine** | **Engine de skills** | [`KAOS-Video-Engine`](https://github.com/HerosMenezes33/KAOS-Video-Engine) *(privado)* | Produção e automação audiovisual (ComfyUI, Blender, Remotion, Playwright, FFmpeg) |
 | **KAOS Research Engine** | **Engine de skills** | [`KAOS-Research-Engine`](https://github.com/HerosMenezes33/KAOS-Research-Engine) *(privado)* | Pesquisa, extração, reconciliação e validação de dados com proveniência verificada |
 | **KAOS Brand Engine** | **Engine de skills** | [`KAOS-Brand-Engine`](https://github.com/HerosMenezes33/KAOS-Brand-Engine) *(privado)* | Identidade visual, design tokens, templates e materiais gráficos padronizados |
-| **KAOS Atlas** | **Projeto** | [`Kaos-Wiki-C6`](https://github.com/HerosMenezes33/Kaos-Wiki-C6) *(público)* | Wiki e ferramentas de Lineage II Interlude C6 publicada em [www.kaoshub.com.br](https://www.kaoshub.com.br) |
+| **KAOS Atlas** | **Projeto** | [`Kaos-Wiki-C6`](https://github.com/HerosMenezes33/Kaos-Wiki-C6) *(público)* | Wiki e ferramentas de Lineage II Interlude C6 publicada em [www.wiki.kaoshub.com.br](https://www.wiki.kaoshub.com.br) |
 | **Dota Society** | **Projeto** | *Em planejamento* | Comunidade e análise competitiva de partidas de Dota 2 |
 | **Obsidian KAOS** | **Base de conhecimento** | *Cofre local* | Memória institucional, arquitetura, backups verificados e continuidade operacional |
 
