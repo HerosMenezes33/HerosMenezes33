@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.kaoshub.com.br">
+  <a href="https://www.wiki.kaoshub.com.br">
     <img src="https://img.shields.io/badge/KAOS_HUB-kaoshub.com.br-FEDD02?style=for-the-badge&logo=vercel&logoColor=070B12&labelColor=070B12" alt="KAOS HUB" />
   </a>
   <a href="https://github.com/HerosMenezes33/Kaos-Wiki-C6">
